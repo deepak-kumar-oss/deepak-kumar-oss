@@ -18,12 +18,12 @@
 <img src="title-connect.svg" width="100%" alt="Multiplayer" />
 <br />
 <br />
-<a href="https://linkedin.com/in/deepak-kumar-0x00"><img src="assets/btn-linkedin.svg" width="180" alt="LinkedIn" /></a>
-<a href="https://instagram.com/_imrahulyadav"><img src="assets/btn-instagram.svg" width="180" alt="Instagram" /></a>
-<a href="mailto:itsmerahul2024@gmail.com"><img src="assets/btn-email.svg" width="180" alt="Email" /></a>
+<a href="https://linkedin.com/in/deepak-kumar-0x00"><img src="btn-linkedin.svg" width="180" alt="LinkedIn" /></a>
+<a href="https://instagram.com/_imrahulyadav"><img src="btn-instagram.svg" width="180" alt="Instagram" /></a>
+<a href="mailto:itsmerahul2024@gmail.com"><img src="btn-email.svg" width="180" alt="Email" /></a>
 
 <br /><br />
-<img src="assets/footer.svg" width="100%" alt="Thanks for playing" />
+<img src="footer.svg" width="100%" alt="Thanks for playing" />
 
 <img src="https://komarev.com/ghpvc/?username=deepak-kumar-oss&style=for-the-badge&color=FFD500&label=VISITORS" alt="Visitor count" />
 
