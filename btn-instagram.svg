@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="52" viewBox="0 0 200 52" shape-rendering="crispEdges" role="img" aria-label="Instagram"><title>Instagram</title><style>
+.tw{animation:tw 1.6s steps(1) infinite}.tw2{animation:tw 2.3s steps(1) infinite}
+.blink{animation:tw 1s steps(1) infinite}
+.fa{animation:fa .4s steps(1) infinite}.fb{animation:fb .4s steps(1) infinite}
+.walk{animation:walk 14s linear infinite}
+.hop{animation:hop 1.2s steps(4) infinite}
+@keyframes tw{50%{opacity:.15}}
+@keyframes fa{50%{opacity:0}}
+@keyframes fb{0%{opacity:0}50%{opacity:1}}
+@keyframes walk{from{transform:translateX(-80px)}to{transform:translateX(900px)}}
+@keyframes hop{50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fb{opacity:0}.walk{transform:translateX(60px)}}
+</style><defs><path id="g73" d="M125 125V250H375V875H125V1000H875V875H625V250H875V125Z"/><path id="g78" d="M0 125V1000H250V875H375V750H500V625H625V1000H875V125H625V375H500V500H375V625H250V125Z"/><path id="g83" d="M125 125V250H0V375H250V250H625V500H125V625H0V875H125V1000H750V875H875V750H625V875H250V625H750V500H875V250H750V125Z"/><path id="g84" d="M375 125V875H125V1000H875V875H625V125Z"/><path id="g65" d="M0 125V750H125V875H250V1000H625V875H750V750H875V125H625V375H250V125ZM250 500H625V750H500V875H375V750H250Z"/><path id="g71" d="M250 125V250H125V375H0V750H125V875H250V1000H875V875H375V750H250V375H375V250H625V500H500V625H875V125Z"/><path id="g82" d="M0 125V1000H750V875H875V500H625V375H750V250H875V125H500V250H375V375H250V125ZM250 500H500V625H625V875H250Z"/><path id="g77" d="M0 125V1000H250V875H375V750H500V875H625V1000H875V125H625V625H500V375H375V625H250V125Z"/></defs><rect class="" x="10" y="6" width="186" height="4" fill="#B38F00"/><rect class="" x="10" y="48" width="186" height="4" fill="#B38F00"/><rect class="" x="6" y="10" width="4" height="38" fill="#B38F00"/><rect class="" x="196" y="10" width="4" height="38" fill="#B38F00"/><rect class="" x="10" y="10" width="186" height="38" fill="#B38F00"/><rect class="" x="4" y="0" width="186" height="4" fill="#FFD500"/><rect class="" x="4" y="42" width="186" height="4" fill="#FFD500"/><rect class="" x="0" y="4" width="4" height="38" fill="#FFD500"/><rect class="" x="190" y="4" width="4" height="38" fill="#FFD500"/><rect class="" x="4" y="4" width="186" height="38" fill="#FFD500"/><g class=""><g transform="translate(34.0 30) scale(0.014 -0.014)" fill="#0D0D0D"><use href="#g73" x="0"/><use href="#g78" x="1000"/><use href="#g83" x="2000"/><use href="#g84" x="3000"/><use href="#g65" x="4000"/><use href="#g71" x="5000"/><use href="#g82" x="6000"/><use href="#g65" x="7000"/><use href="#g77" x="8000"/></g></g></svg>
